@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 圈每周十件大事</title>
+<meta name="description" content="每周一次的双榜 AI 大事清单：从业者圈 × 中文互联网，真实数据。">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1115">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F4EF">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script>
+/* 提前确定主题，避免加载闪烁：?theme 参数 > 手动选择 > 跟随系统 */
+try{
+  var _t = new URLSearchParams(location.search).get('theme');
+  if(!_t){ try{ _t = localStorage.getItem('aiweekly-theme'); }catch(e){} }
+  if(_t === 'light' || _t === 'dark') document.documentElement.setAttribute('data-theme', _t);
+}catch(e){}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div id="app" aria-live="polite"><div class="loading">载入中…</div></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
