@@ -13,3 +13,4 @@ data/raw/
 /PUBLIC_URL.txt
 /.notify-state
 /notify-readonly.sh
+/setup-github.sh
