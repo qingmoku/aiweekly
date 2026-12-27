@@ -1,0 +1,80 @@
+name: weekly
+
+on:
+  schedule:
+    # 每周五 19:30 Asia/Shanghai（UTC 11:30）。GitHub cron 高峰期会延迟 5~30 分钟
+    - cron: '30 11 * * 5'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '只抓取与生成，不提交/不发布'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aiweekly-weekly
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 安装依赖
+        run: python3 -m pip install --quiet requests pyyaml
+
+      - name: 抓取 + 数据管道
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python3 pipeline/run.py --force
+
+      - name: 同步站点数据 + bump SW 版本
+        run: |
+          set -euo pipefail
+          WEEK=$(python3 -c "import json;print(json.load(open('data/index.json'))['latest'])")
+          echo "WEEK=$WEEK" >> "$GITHUB_ENV"
+          cp data/snapshot-*.json data/index.json site/data/
+          python3 - "$WEEK" <<'PY'
+          import re, sys, pathlib
+          week = sys.argv[1]
+          p = pathlib.Path('site/sw.js')
+          s = p.read_text(encoding='utf-8')
+          s2 = re.sub(r"var VERSION = '[^']*';", "var VERSION = 'aiweekly-%s';" % week, s, count=1)
+          if s2 == s:
+              raise SystemExit('sw.js 里没找到 VERSION 行')
+          p.write_text(s2, encoding='utf-8')
+          print('sw VERSION ->', week)
+          PY
+          cat data/index.json
+
+      - name: 提交到主分支
+        if: ${{ github.event_name != 'workflow_dispatch' || !inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          git config user.name "aiweekly-bot"
+          git config user.email "aiweekly-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "周更 ${WEEK}：两榜快照与站点数据"
+            git push
+          fi
+
+      - name: 发布到 gh-pages
+        if: ${{ github.event_name != 'workflow_dispatch' || !inputs.dry_run }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: ${{ github.repository }}
+        run: sh publish.sh

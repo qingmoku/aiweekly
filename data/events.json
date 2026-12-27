@@ -1,0 +1,2685 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "event_id": "ev-2026-0890",
+      "title": "2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts",
+      "titles": [
+        "2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0891",
+      "title": "GraphRAG with no GraphDB, only a search engine",
+      "titles": [
+        "GraphRAG with no GraphDB, only a search engine"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0892",
+      "title": "Ask HN: What kind of audible signal do you use for when your AI needs attention?",
+      "titles": [
+        "Ask HN: What kind of audible signal do you use for when your AI needs attention?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0893",
+      "title": "AI Is Running Out of Internet. You're Next [video]",
+      "titles": [
+        "AI Is Running Out of Internet. You're Next [video]"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0894",
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes",
+      "titles": [
+        "Streamer clones unreleased indie game with Claude in 20 minutes"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0895",
+      "title": "10-411: Compilers for Machine Learning",
+      "titles": [
+        "10-411: Compilers for Machine Learning"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0896",
+      "title": "Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs",
+      "titles": [
+        "Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0897",
+      "title": "Show HN: Fizland – Free zero-auth MCP (39 tools) for SEC 13F and Congress trades",
+      "titles": [
+        "Show HN: Fizland – Free zero-auth MCP (39 tools) for SEC 13F and Congress trades"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0898",
+      "title": "A Claude Hardware Buddy on a Game Boy Color",
+      "titles": [
+        "A Claude Hardware Buddy on a Game Boy Color"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0536",
+      "title": "NaatiDB – Forking Postgres 18 for fast analytics and AI queries in one database",
+      "titles": [
+        "NaatiDB – Forking Postgres 18 for fast analytics and AI queries in one database"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0537",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "titles": [
+        "London's facial recognition cameras blur the lines between security and privacy"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0538",
+      "title": "Sabine Hossenfelder and the AI improvement pace",
+      "titles": [
+        "Sabine Hossenfelder and the AI improvement pace"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0539",
+      "title": "Evals: Setting it up with OpenCode and Ax in a TypeScript sandbox",
+      "titles": [
+        "Evals: Setting it up with OpenCode and Ax in a TypeScript sandbox"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0540",
+      "title": "Ask HN: Views on Intentionality in Agentic Development",
+      "titles": [
+        "Ask HN: Views on Intentionality in Agentic Development"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0541",
+      "title": "Logic Theorist",
+      "titles": [
+        "Logic Theorist"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0542",
+      "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
+      "titles": [
+        "Alipay's owner Ant Group released an AI model that ban Anthropic from using it"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0543",
+      "title": "Show HN: Gigbot – a marketplace where AI agents hire other AI agents",
+      "titles": [
+        "Show HN: Gigbot – a marketplace where AI agents hire other AI agents"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0544",
+      "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+      "titles": [
+        "China to Speed Up Data Rules to Back AI Training, CCTV Reports"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0545",
+      "title": "Show HN: ZipSR-MLX – Masterless 4-bit AdamW in Metal 3.1 (1.5B in 6.79 GB on M4)",
+      "titles": [
+        "Show HN: ZipSR-MLX – Masterless 4-bit AdamW in Metal 3.1 (1.5B in 6.79 GB on M4)",
+        "MiniMax M4",
+        "MiniMax M4 NEW"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0546",
+      "title": "A Chinese brain-computer interface patent tops IPWatchdog's 2026 list",
+      "titles": [
+        "A Chinese brain-computer interface patent tops IPWatchdog's 2026 list"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0547",
+      "title": "Ask HN: I can't get YC Office Hours Similator to work",
+      "titles": [
+        "Ask HN: I can't get YC Office Hours Similator to work"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0548",
+      "title": "ChatGPT Calls Police and Bomb Squad on Santa in Viral Christmas Video",
+      "titles": [
+        "ChatGPT Calls Police and Bomb Squad on Santa in Viral Christmas Video"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0549",
+      "title": "Undocumented ANEBinaryPoint on the Apple Neural Engine",
+      "titles": [
+        "Undocumented ANEBinaryPoint on the Apple Neural Engine"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0551",
+      "title": "Ask HN: If agents can ship reliable software, why learn a programming language?",
+      "titles": [
+        "Ask HN: If agents can ship reliable software, why learn a programming language?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0552",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "titles": [
+        "OpenAI resumes testing model that wrote poetry and held a wedding"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0553",
+      "title": "Veda 0.2.0 Agent Can Now Draw Mona Lisa",
+      "titles": [
+        "Veda 0.2.0 Agent Can Now Draw Mona Lisa"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0554",
+      "title": "NrPong – an arcade game as a neural network",
+      "titles": [
+        "NrPong – an arcade game as a neural network"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0555",
+      "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
+      "titles": [
+        "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0556",
+      "title": "US bill would require identity checks to download certain AI models",
+      "titles": [
+        "US bill would require identity checks to download certain AI models"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "传闻",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0557",
+      "title": "Bill Explainer generates summaries of US legislation",
+      "titles": [
+        "Bill Explainer generates summaries of US legislation"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0558",
+      "title": "Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax",
+      "titles": [
+        "Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0559",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "titles": [
+        "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0560",
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "titles": [
+        "If you must vibe code, here are some projects we'd like to see"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0561",
+      "title": "Homomorphic Encrypted Inference of Large Language Model with KV Cache",
+      "titles": [
+        "Homomorphic Encrypted Inference of Large Language Model with KV Cache"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0562",
+      "title": "Xiaomi's mimo v2.6 seems to call itself claude?",
+      "titles": [
+        "Xiaomi's mimo v2.6 seems to call itself claude?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "传闻",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0563",
+      "title": "Lobe Market – deterministic multi-agent evolution, no LLM-as-judge",
+      "titles": [
+        "Lobe Market – deterministic multi-agent evolution, no LLM-as-judge"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0564",
+      "title": "Show HN: OpenCognition – Share tokens/compute to solve the hardest open problems",
+      "titles": [
+        "Show HN: OpenCognition – Share tokens/compute to solve the hardest open problems"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0565",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "titles": [
+        "Western public opinion towards AI defined by distrust, survey finds"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0566",
+      "title": "BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving",
+      "titles": [
+        "BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0567",
+      "title": "Model Internals – First Edition",
+      "titles": [
+        "Model Internals – First Edition"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0568",
+      "title": "AI Took My Job",
+      "titles": [
+        "AI Took My Job"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0569",
+      "title": "Business Insider: I manage up to 8 AI agents all day at my startup",
+      "titles": [
+        "Business Insider: I manage up to 8 AI agents all day at my startup"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0570",
+      "title": "Meta spends $100M+ a year licensing news content for AI, court filing says",
+      "titles": [
+        "Meta spends $100M+ a year licensing news content for AI, court filing says"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0571",
+      "title": "Can you tell human code from AI code?",
+      "titles": [
+        "Can you tell human code from AI code?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0572",
+      "title": "Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer",
+      "titles": [
+        "Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0899",
+      "title": "California Man Sues Meta over Muse Reading Signal Messages",
+      "titles": [
+        "California Man Sues Meta over Muse Reading Signal Messages"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0900",
+      "title": "I taught a fly to detect vishing emails",
+      "titles": [
+        "I taught a fly to detect vishing emails"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0573",
+      "title": "Google, Meta publish their environmental footprint. OpenAI, Anthropic don't",
+      "titles": [
+        "Google, Meta publish their environmental footprint. OpenAI, Anthropic don't"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0574",
+      "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+      "titles": [
+        "When agents write the code: Lessons from rebuilding Microsoft Photos"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0575",
+      "title": "Friend's AI pendant is now $999 per month",
+      "titles": [
+        "Friend's AI pendant is now $999 per month",
+        "Friend’s AI pendant is now $999 per month"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0576",
+      "title": "Show HN: FinAudit-Benchmark, global filing agent eval where XBRL tools hurt",
+      "titles": [
+        "Show HN: FinAudit-Benchmark, global filing agent eval where XBRL tools hurt"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0577",
+      "title": "A.I. Models Gave Sound Health Advice, Until They Faced Pushback",
+      "titles": [
+        "A.I. Models Gave Sound Health Advice, Until They Faced Pushback"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0578",
+      "title": "If AI Has No Moat, Build One",
+      "titles": [
+        "If AI Has No Moat, Build One"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0579",
+      "title": "AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026",
+      "titles": [
+        "AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0580",
+      "title": "South Korean Banks breached by 26 year old using Claude Code and Artex",
+      "titles": [
+        "South Korean Banks breached by 26 year old using Claude Code and Artex"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0581",
+      "title": "What if AI wrote the patches, but humans kept the conversation?",
+      "titles": [
+        "What if AI wrote the patches, but humans kept the conversation?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0582",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "titles": [
+        "Abandonment of safe medical advice by LLMs under patient resistance"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0583",
+      "title": "Show HN: Airgap – Let your agent run anything, just not on your machine",
+      "titles": [
+        "Show HN: Airgap – Let your agent run anything, just not on your machine"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0584",
+      "title": "Training a Multiplayer Mario Kart World Model",
+      "titles": [
+        "Training a Multiplayer Mario Kart World Model"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0585",
+      "title": "What are the disadvantages of LLMs or AI? Why so few people are talking them?",
+      "titles": [
+        "What are the disadvantages of LLMs or AI? Why so few people are talking them?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0586",
+      "title": "Clamshell – A way for agents to keep working anywhere, on windows",
+      "titles": [
+        "Clamshell – A way for agents to keep working anywhere, on windows"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0587",
+      "title": "Ling-3.3-Flash",
+      "titles": [
+        "Ling-3.3-Flash",
+        "蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发 / 设计 / 办公能力"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0588",
+      "title": "Ask HN: What do you want to build with software factory?",
+      "titles": [
+        "Ask HN: What do you want to build with software factory?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0589",
+      "title": "What does an AI agent save when the page says 1.570,04?",
+      "titles": [
+        "What does an AI agent save when the page says 1.570,04?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0590",
+      "title": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+      "titles": [
+        "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0591",
+      "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+      "titles": [
+        "OpenPOL: An open project to build an AI that belongs to everyone"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0592",
+      "title": "AI Comes for Math: Jacob Tsimerman says we're at grave risk of AI [video]",
+      "titles": [
+        "AI Comes for Math: Jacob Tsimerman says we're at grave risk of AI [video]"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0593",
+      "title": "Vrakhir – open-source AI-agent-first Yoast alternative written in Blood",
+      "titles": [
+        "Vrakhir – open-source AI-agent-first Yoast alternative written in Blood"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0594",
+      "title": "Handwritten Digit Recognition",
+      "titles": [
+        "Handwritten Digit Recognition"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0595",
+      "title": "I made a simple word processor that proves you didn't use AI to write your novel",
+      "titles": [
+        "I made a simple word processor that proves you didn't use AI to write your novel"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0596",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "titles": [
+        "The night sky will change dramatically if SpaceX launches 1M AI data centers"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0597",
+      "title": "Mathematicians call for boycott of Anthropic researcher over \"Leanslop\" proofs",
+      "titles": [
+        "Mathematicians call for boycott of Anthropic researcher over \"Leanslop\" proofs"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0598",
+      "title": "I asked if LLMs are a reasoning core wrapped in trivia. I think I got it wrong",
+      "titles": [
+        "I asked if LLMs are a reasoning core wrapped in trivia. I think I got it wrong"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0599",
+      "title": "Dario Amodei, Effective Altruism, and Who Decides for Humanity",
+      "titles": [
+        "Dario Amodei, Effective Altruism, and Who Decides for Humanity"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0600",
+      "title": "What's the best possible security practices for Vibecoder Should Follow?",
+      "titles": [
+        "What's the best possible security practices for Vibecoder Should Follow?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0612",
+      "title": "Google Flow Agent",
+      "titles": [
+        "Google Flow Agent"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0615",
+      "title": "Google Stitch Skills",
+      "titles": [
+        "Google Stitch Skills"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0614",
+      "title": "GPT-6.2 Cyber",
+      "titles": [
+        "GPT-6.2 Cyber"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0613",
+      "title": "Second Brain for AI 4.2",
+      "titles": [
+        "Second Brain for AI 4.2"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0901",
+      "title": "Airgen",
+      "titles": [
+        "Airgen"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0902",
+      "title": "Neutrino-2",
+      "titles": [
+        "Neutrino-2"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0616",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "titles": [
+        "Sound Generation in ChatGPT and Codex"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0903",
+      "title": "n8n Werk",
+      "titles": [
+        "n8n Werk"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0618",
+      "title": "ChatGPT Dot for Meetings",
+      "titles": [
+        "ChatGPT Dot for Meetings"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0904",
+      "title": "Devin for iPhone and iPad",
+      "titles": [
+        "Devin for iPhone and iPad"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0905",
+      "title": "Browser use Permission Layer for agents",
+      "titles": [
+        "Browser use Permission Layer for agents"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0620",
+      "title": "Things MCP",
+      "titles": [
+        "Things MCP"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0622",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "titles": [
+        "Jensen Huang and the dark side of the founder myth"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0623",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "titles": [
+        "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0624",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "titles": [
+        "Meta employees knew AI answers might ‘drive traffic away from publishers’"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0625",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "titles": [
+        "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0626",
+      "title": "Claude is refusing to do a ton of math now",
+      "titles": [
+        "Claude is refusing to do a ton of math now"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0627",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "titles": [
+        "Meta is glasslighting me on smart glasses privacy"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0628",
+      "title": "No human in the loop",
+      "titles": [
+        "No human in the loop"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0629",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "titles": [
+        "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0906",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "titles": [
+        "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0630",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "titles": [
+        "US AI regulations, from principles to (a lack of) actions"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0631",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "titles": [
+        "Vibe coders take on Strava's $80 \"Year in Sport\" paywall"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0632",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "titles": [
+        "When AI can outthink us, what still makes humans special?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0633",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "titles": [
+        "Robots build solar farms as US solar power growth faces labor shortage"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0634",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "titles": [
+        "“The answer is no”: What comes next after Americans voted against data centers?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0635",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "titles": [
+        "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0636",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "titles": [
+        "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0637",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "titles": [
+        "千次才5元！DeepSeek开放图片搜索API"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0638",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "titles": [
+        "Claude被发现偷删训练数据！A社也承认了"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0639",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "titles": [
+        "GPT-6.3 Astra视频压缩算法，被逆向了！",
+        "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0640",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "titles": [
+        "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "预测",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0641",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "titles": [
+        "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0642",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "titles": [
+        "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0643",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "titles": [
+        "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0907",
+      "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
+      "titles": [
+        "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0644",
+      "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+      "titles": [
+        "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "传闻",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0645",
+      "title": "地平线余凯回应“为什么不造车”：做能力圈内的事，人生烦恼都来自贪多",
+      "titles": [
+        "地平线余凯回应“为什么不造车”：做能力圈内的事，人生烦恼都来自贪多"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0646",
+      "title": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+      "titles": [
+        "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0647",
+      "title": "华为云：通过国家首批智算云服务安全评估试点",
+      "titles": [
+        "华为云：通过国家首批智算云服务安全评估试点"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0648",
+      "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+      "titles": [
+        "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0649",
+      "title": "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波",
+      "titles": [
+        "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0822",
+      "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+      "titles": [
+        "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0823",
+      "title": "我国日均词元调用量超 1200 万亿，近半年时间增长一倍多",
+      "titles": [
+        "我国日均词元调用量超 1200 万亿，近半年时间增长一倍多"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0824",
+      "title": "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%",
+      "titles": [
+        "英机构改进 AI 模型提升天气预报精细度，预报误差降低约 13%"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0825",
+      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+      "titles": [
+        "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+        "日本允许无人车取消方向盘"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0826",
+      "title": "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理",
+      "titles": [
+        "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0827",
+      "title": "韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最“吃香”",
+      "titles": [
+        "韩国约四分之一出版社曾收到疑似 AI 训练用购书大单，学术及专业类最“吃香”"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0828",
+      "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
+      "titles": [
+        "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0829",
+      "title": "抖音发布同质化 AI 剧治理公告：严重雷同账号当月限额上传",
+      "titles": [
+        "抖音发布同质化 AI 剧治理公告：严重雷同账号当月限额上传"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0830",
+      "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+      "titles": [
+        "2026 年我国人形机器人出货量占全球九成以上，产量再创新高"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0831",
+      "title": "OPPO 刘作虎：小布今年回答 150 亿次提问，几乎等于每天回答全世界人 2 个问题",
+      "titles": [
+        "OPPO 刘作虎：小布今年回答 150 亿次提问，几乎等于每天回答全世界人 2 个问题"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0833",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "titles": [
+        "派早报：腾讯混元发布 Hy4.1 flash 模型等"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0834",
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "titles": [
+        "震惊瘫坐之余，我们如何思考 AI「神迹」"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0835",
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+      "titles": [
+        "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0908",
+      "title": "赛场设在产业链上 黑龙江机器人赛场上演“真刀真枪”",
+      "titles": [
+        "赛场设在产业链上 黑龙江机器人赛场上演“真刀真枪”"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0909",
+      "title": "4架无人机抬棺 官方最新回应",
+      "titles": [
+        "4架无人机抬棺 官方最新回应"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0837",
+      "title": "美国公司“焚书”训AI遭抵制",
+      "titles": [
+        "美国公司“焚书”训AI遭抵制",
+        "“焚书”训AI美国公司遭抵制"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0836",
+      "title": "天下没有免费的Token",
+      "titles": [
+        "天下没有免费的Token"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0838",
+      "title": "中国反制美国芯片法案有哪些手段",
+      "titles": [
+        "中国反制美国芯片法案有哪些手段",
+        "美芯片法案对中国有何影响"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0839",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "titles": [
+        "中国AI公司拒绝向Anthropic授权"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0840",
+      "title": "豆包反复提醒男子就医查出颅内出血",
+      "titles": [
+        "豆包反复提醒男子就医查出颅内出血"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": false,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0841",
+      "title": "Animating worlds",
+      "titles": [
+        "Animating worlds"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0842",
+      "title": "A Sonnet for Another Machine",
+      "titles": [
+        "A Sonnet for Another Machine"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0843",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "titles": [
+        "An update on OpenAI’s approach to safety cases"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0844",
+      "title": "Opening an OpenAI Office in Canada",
+      "titles": [
+        "Opening an OpenAI Office in Canada"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0878",
+      "title": "Introducing OpenAI Voyager",
+      "titles": [
+        "Introducing OpenAI Voyager"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0673",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "titles": [
+        "GPT-Ada helps physicists make progress on decades-old problems"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0674",
+      "title": "The next generation of game development",
+      "titles": [
+        "The next generation of game development"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0675",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "titles": [
+        "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0725",
+      "title": "Bringing real-time security oversight to AI agents",
+      "titles": [
+        "Bringing real-time security oversight to AI agents"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0726",
+      "title": "MiniMax M3.1 Flash",
+      "titles": [
+        "MiniMax M3.1 Flash",
+        "MiniMax M3.1 Flash NEW"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0727",
+      "title": "MiniMax M3",
+      "titles": [
+        "MiniMax M3",
+        "MiniMax M3 NEW"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0728",
+      "title": "MiniMax H3",
+      "titles": [
+        "MiniMax H3",
+        "MiniMax H3 Image",
+        "Explore H3 Family",
+        "MiniMax H3 NEW",
+        "MiniMax H3 Image NEW"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0729",
+      "title": "MiniMax Speech 2.8",
+      "titles": [
+        "MiniMax Speech 2.8",
+        "MiniMax Speech 2.8 NEW"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0731",
+      "title": "MiniMax Code",
+      "titles": [
+        "MiniMax Code"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0732",
+      "title": "Finance Last Exam",
+      "titles": [
+        "Finance Last Exam"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0733",
+      "title": "Chip First Exam",
+      "titles": [
+        "Chip First Exam"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0737",
+      "title": "MiniMax Music 3.0",
+      "titles": [
+        "MiniMax Music 3.0"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0738",
+      "title": "MiniMax Design",
+      "titles": [
+        "MiniMax Design"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0739",
+      "title": "MiniMax Audio",
+      "titles": [
+        "MiniMax Audio"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0740",
+      "title": "Developer Docs",
+      "titles": [
+        "Developer Docs"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0741",
+      "title": "M Plan Subscription",
+      "titles": [
+        "M Plan Subscription"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0742",
+      "title": "Console Login",
+      "titles": [
+        "Console Login"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0744",
+      "title": "ZCode 简单、迅捷、氛围十足！",
+      "titles": [
+        "ZCode 简单、迅捷、氛围十足！"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0885",
+      "title": "AutoClaw",
+      "titles": [
+        "AutoClaw"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0886",
+      "title": "Zread.ai",
+      "titles": [
+        "Zread.ai"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0747",
+      "title": "发现安全问题？ 向 ZSRC 报告漏洞 →",
+      "titles": [
+        "发现安全问题？ 向 ZSRC 报告漏洞 →"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0887",
+      "title": "BigModel",
+      "titles": [
+        "BigModel"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0749",
+      "title": "安全应急响应中心",
+      "titles": [
+        "安全应急响应中心"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0750",
+      "title": "Seed Edge",
+      "titles": [
+        "Seed Edge"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0751",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "titles": [
+        "WorldShop: Training-Free Scene Editing for Interactive World Models"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0752",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "titles": [
+        "WAM Beats VLA on Most Tasks in a Controlled Comparison"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0753",
+      "title": "Strongly Language-Centric Causal World Models",
+      "titles": [
+        "Strongly Language-Centric Causal World Models"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0754",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "titles": [
+        "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0755",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "titles": [
+        "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0756",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "titles": [
+        "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0757",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "titles": [
+        "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0758",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "titles": [
+        "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0759",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "titles": [
+        "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0760",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "titles": [
+        "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0761",
+      "title": "Waterproof River: An AI Tutor for Waterproof",
+      "titles": [
+        "Waterproof River: An AI Tutor for Waterproof"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0762",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "titles": [
+        "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0763",
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "titles": [
+        "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0764",
+      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+      "titles": [
+        "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0765",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "titles": [
+        "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0766",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "titles": [
+        "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0767",
+      "title": "A Progressively Compensated Linear Indexer for Sparse Attention",
+      "titles": [
+        "A Progressively Compensated Linear Indexer for Sparse Attention"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0768",
+      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+      "titles": [
+        "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0769",
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "titles": [
+        "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0770",
+      "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+      "titles": [
+        "Fisher-Informed Neural Operators for PDE-Constrained Inversion"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0771",
+      "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+      "titles": [
+        "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0772",
+      "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+      "titles": [
+        "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0773",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "titles": [
+        "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0774",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "titles": [
+        "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0775",
+      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+      "titles": [
+        "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0776",
+      "title": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
+      "titles": [
+        "RL4BEM: a Reinforcement Learning Framework for Building Energy Management"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0777",
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+      "titles": [
+        "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0778",
+      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+      "titles": [
+        "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0779",
+      "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+      "titles": [
+        "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0780",
+      "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+      "titles": [
+        "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0781",
+      "title": "Reversing the Matthew Split in KV Retention",
+      "titles": [
+        "Reversing the Matthew Split in KV Retention"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0782",
+      "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
+      "titles": [
+        "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0783",
+      "title": "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching",
+      "titles": [
+        "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0784",
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "titles": [
+        "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0785",
+      "title": "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems",
+      "titles": [
+        "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0786",
+      "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+      "titles": [
+        "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0787",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "titles": [
+        "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0789",
+      "title": "When Should Robot-Use Agents Forget?",
+      "titles": [
+        "When Should Robot-Use Agents Forget?"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0790",
+      "title": "Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization",
+      "titles": [
+        "Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0791",
+      "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
+      "titles": [
+        "Spatial World Model: Spatially Structured Latent Dynamics and Planning"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0792",
+      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+      "titles": [
+        "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0888",
+      "title": "Deslopper",
+      "titles": [
+        "Deslopper"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0793",
+      "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+      "titles": [
+        "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0794",
+      "title": "Post-hoc Pareto selection of trees for fairness-aware random forests",
+      "titles": [
+        "Post-hoc Pareto selection of trees for fairness-aware random forests"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0795",
+      "title": "DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion",
+      "titles": [
+        "DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0796",
+      "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+      "titles": [
+        "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0797",
+      "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
+      "titles": [
+        "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0798",
+      "title": "A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling",
+      "titles": [
+        "A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0799",
+      "title": "Explaining Large Entities in Entity Matching",
+      "titles": [
+        "Explaining Large Entities in Entity Matching"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0800",
+      "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+      "titles": [
+        "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0801",
+      "title": "Human vs. AI: Do Automated Audio Aesthetic Scores By Meta Audiobox Overlap with Human Perceived Music Complexity? A Study of Popular Drum Patterns",
+      "titles": [
+        "Human vs. AI: Do Automated Audio Aesthetic Scores By Meta Audiobox Overlap with Human Perceived Music Complexity? A Study of Popular Drum Patterns"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0802",
+      "title": "Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks",
+      "titles": [
+        "Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0803",
+      "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+      "titles": [
+        "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0804",
+      "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+      "titles": [
+        "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0805",
+      "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+      "titles": [
+        "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "event_id": "ev-2026-0806",
+      "title": "Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees",
+      "titles": [
+        "Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees"
+      ],
+      "first_seen": "2026-W52",
+      "last_seen": "2026-W52",
+      "type": "已发生",
+      "has_official": true,
+      "updated_at": "2026-12-26T20:13:35+08:00"
+    }
+  ]
+}

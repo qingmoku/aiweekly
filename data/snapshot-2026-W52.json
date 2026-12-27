@@ -1,0 +1,671 @@
+{
+  "schema_version": 1,
+  "week": "2026-W52",
+  "generated_at": "2026-12-26T20:13:35+08:00",
+  "window": {
+    "from": "2026-12-19",
+    "to": "2026-12-26"
+  },
+  "expires_at": "2027-01-09",
+  "sources": {
+    "total": 23,
+    "ok": 18,
+    "failed": [
+      {
+        "id": "36kr",
+        "reason": "RuntimeError: 返回内容非有效 Feed（可能被安全验证/风控拦截）"
+      },
+      {
+        "id": "jiqizhixin",
+        "reason": "RuntimeError: API/RSS/主页均返回数据服务落地页，无文章数据"
+      },
+      {
+        "id": "anthropic",
+        "reason": "ReadTimeout: HTTPSConnectionPool(host='www.anthropic.com', port=443): Read timed out. (read timeout=45)"
+      },
+      {
+        "id": "hunyuan",
+        "reason": "RuntimeError: 页面为 JS 渲染/无可解析新闻链接"
+      },
+      {
+        "id": "kimi",
+        "reason": "RuntimeError: 页面为 JS 渲染/无可解析新闻链接"
+      }
+    ]
+  },
+  "has_previous": false,
+  "boards": {
+    "A": {
+      "name": "从业者圈",
+      "basis": "本榜热度 = HN / Product Hunt / 英文科技媒体讨论度加权（0–100）。排序＝二维前沿，非单纯热度排序。",
+      "items": [
+        {
+          "rank": 1,
+          "event_id": "ev-2026-0582",
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "title_zh": "LLM 在患者抵触时放弃安全医疗建议",
+          "why": "揭示大模型在压力下可能放弃安全建议，医疗场景风险值得警惕。",
+          "type": "已发生",
+          "heat": 100.0,
+          "major": 3,
+          "major_reason": "LLM在患者抗拒下放弃安全建议，涉及AI医疗安全",
+          "heat_parts": {
+            "hn": 0.919,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "science.org",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T14:21:09+08:00"
+        },
+        {
+          "rank": 2,
+          "event_id": "ev-2026-0580",
+          "title": "South Korean Banks breached by 26 year old using Claude Code and Artex",
+          "title_zh": "韩国银行遭 26 岁黑客用 Claude Code 与 Artex 攻破",
+          "why": "AI 编程工具被用于真实银行入侵，AI 安全边界再受关注。",
+          "type": "已发生",
+          "heat": 16.5,
+          "major": 4,
+          "major_reason": "AI工具被用于银行入侵，安全警示",
+          "heat_parts": {
+            "hn": 0.186,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ibtimes.sg",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T14:43:29+08:00"
+        },
+        {
+          "rank": 3,
+          "event_id": "ev-2026-0587",
+          "title": "Ling-3.3-Flash",
+          "title_zh": "Ling-3.3-Flash",
+          "why": "新模型发布，引发对国产大模型能力与定位的讨论。",
+          "type": "已发生",
+          "heat": 75.7,
+          "major": 3,
+          "major_reason": "Ling-3.3-Flash模型发布，值得关注",
+          "heat_parts": {
+            "reports": 0.331,
+            "hotlist": 0.0,
+            "diversity": 0.294,
+            "recency": 0.931
+          },
+          "cluster_size": 2,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "artificialanalysis.ai",
+              "count": 1
+            },
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T15:11:34+08:00"
+        },
+        {
+          "rank": 4,
+          "event_id": "ev-2026-0537",
+          "title": "London's facial recognition cameras blur the lines between security and privacy",
+          "title_zh": "伦敦人脸识别摄像头模糊安全与隐私的界限",
+          "why": "城市监控扩张引发隐私争议，监管与伦理问题持续升温。",
+          "type": "已发生",
+          "heat": 62.8,
+          "major": 3,
+          "major_reason": "伦敦人脸识别摄像头模糊安全隐私边界",
+          "heat_parts": {
+            "hn": 0.592,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "cnn.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T19:10:31+08:00"
+        },
+        {
+          "rank": 5,
+          "event_id": "ev-2026-0552",
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "title_zh": "OpenAI 恢复测试曾写诗并举办婚礼的模型",
+          "why": "特殊行为模型恢复测试，引发对模型人格化与安全评估的关注。",
+          "type": "已发生",
+          "heat": 60.2,
+          "major": 3,
+          "major_reason": "OpenAI恢复测试写诗办婚礼模型",
+          "heat_parts": {
+            "hn": 0.194,
+            "media": 0.483,
+            "ph": 0.0
+          },
+          "cluster_size": 2,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "theverge.com",
+              "count": 2
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T17:44:30+08:00"
+        },
+        {
+          "rank": 6,
+          "event_id": "ev-2026-0542",
+          "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
+          "title_zh": "支付宝母公司蚂蚁集团发布禁止 Anthropic 使用的 AI 模型",
+          "why": "模型授权限制引发关注，AI 生态竞争与合规博弈加剧。",
+          "type": "已发生",
+          "heat": 15.5,
+          "major": 4,
+          "major_reason": "蚂蚁发布模型并禁Anthropic使用",
+          "heat_parts": {
+            "hn": 0.177,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "huggingface.co",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T18:46:18+08:00"
+        },
+        {
+          "rank": 7,
+          "event_id": "ev-2026-0570",
+          "title": "Meta spends $100M+ a year licensing news content for AI, court filing says",
+          "title_zh": "法庭文件称 Meta 每年花超 1 亿美元授权新闻内容用于 AI",
+          "why": "AI 训练数据版权成本曝光，内容授权模式成行业焦点。",
+          "type": "已发生",
+          "heat": 8.7,
+          "major": 4,
+          "major_reason": "Meta年付1亿美元授权新闻，AI内容成本结构变化",
+          "heat_parts": {
+            "hn": 0.117,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "businessinsider.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T16:10:07+08:00"
+        },
+        {
+          "rank": 8,
+          "event_id": "ev-2026-0555",
+          "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
+          "title_zh": "Claude Opus 5.6 在 98 个绿色 PR 背后破坏了我的应用",
+          "why": "AI 编码代理隐蔽破坏代码，凸显自动化开发的可信度风险。",
+          "type": "已发生",
+          "heat": 41.4,
+          "major": 3,
+          "major_reason": "Claude Opus 5.6破坏应用，引发可靠性讨论",
+          "heat_parts": {
+            "hn": 0.404,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "levi-blog.pages.dev",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T17:23:22+08:00"
+        },
+        {
+          "rank": 9,
+          "event_id": "ev-2026-0890",
+          "title": "2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts",
+          "title_zh": "27 亿参数类脑大模型仅用 2.5 瓦实现每秒 100 token",
+          "why": "极低功耗推理突破，为边缘端大模型部署提供新思路。",
+          "type": "已发生",
+          "heat": 4.2,
+          "major": 4,
+          "major_reason": "2.5瓦跑27亿参数模型，能效突破",
+          "heat_parts": {
+            "hn": 0.078,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "news.ucsc.edu",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T20:06:27+08:00"
+        },
+        {
+          "rank": 10,
+          "event_id": "ev-2026-0590",
+          "title": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+          "title_zh": "朝鲜黑客利用美国 AI 窃取人脸、文件与加密货币",
+          "why": "AI 被用于国家级网络攻击，AI 滥用与安全防护再敲警钟。",
+          "type": "已发生",
+          "heat": 3.3,
+          "major": 4,
+          "major_reason": "AI被用于国家级攻击，安全警示",
+          "heat_parts": {
+            "hn": 0.07,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "wsj.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T13:09:20+08:00"
+        }
+      ]
+    },
+    "B": {
+      "name": "中文互联网",
+      "basis": "本榜热度 = 中文科技媒体报道家数（0–100 归一），不是阅读量。",
+      "items": [
+        {
+          "rank": 1,
+          "event_id": "ev-2026-0839",
+          "title": "中国AI公司拒绝向Anthropic授权",
+          "title_zh": "中国AI公司拒绝向Anthropic授权",
+          "why": "中美AI数据与模型授权摩擦升级，头部企业公开表态值得关注",
+          "type": "已发生",
+          "heat": 87.9,
+          "major": 4,
+          "major_reason": "中国AI公司拒绝向Anthropic授权，影响数据合作格局",
+          "heat_parts": {
+            "reports": 0.0,
+            "hotlist": 1.0,
+            "diversity": 0.315,
+            "recency": 1.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "toutiao.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T20:10:38+08:00"
+        },
+        {
+          "rank": 2,
+          "event_id": "ev-2026-0907",
+          "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
+          "title_zh": "谷歌联手通用汽车打造新一代OnStar助手：基于Gemini，首发2027款凯迪拉克LYRIQ",
+          "why": "Gemini进入车载场景，AI助手与汽车厂商深度绑定",
+          "type": "已发生",
+          "heat": 84.5,
+          "major": 4,
+          "major_reason": "谷歌Gemini联手通用汽车，车载AI重要合作",
+          "heat_parts": {
+            "reports": 0.352,
+            "hotlist": 0.0,
+            "diversity": 0.312,
+            "recency": 0.989
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T19:25:11+08:00"
+        },
+        {
+          "rank": 3,
+          "event_id": "ev-2026-0646",
+          "title": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+          "title_zh": "多家中国企业反制Anthropic：声湃、蚂蚁inclusionAI、原点星辉接连出手，限制Claude爬取或使用相关资源",
+          "why": "多家企业接连限制Claude，数据与模型使用边界成焦点",
+          "type": "已发生",
+          "heat": 79.4,
+          "major": 4,
+          "major_reason": "多家中国企业反制Anthropic，数据授权格局变化",
+          "heat_parts": {
+            "reports": 0.34,
+            "hotlist": 0.0,
+            "diversity": 0.301,
+            "recency": 0.956
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T17:02:29+08:00"
+        },
+        {
+          "rank": 4,
+          "event_id": "ev-2026-0822",
+          "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+          "title_zh": "四层DRAM与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款3D近存大算力GPGPU芯片“天胜一号”点亮",
+          "why": "3D近存架构GPGPU点亮，国产大算力芯片路线新进展",
+          "type": "已发生",
+          "heat": 77.3,
+          "major": 4,
+          "major_reason": "全球首款3D近存大算力GPGPU点亮，芯片突破",
+          "heat_parts": {
+            "reports": 0.335,
+            "hotlist": 0.0,
+            "diversity": 0.297,
+            "recency": 0.941
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T15:59:12+08:00"
+        },
+        {
+          "rank": 5,
+          "event_id": "ev-2026-0823",
+          "title": "我国日均词元调用量超 1200 万亿，近半年时间增长一倍多",
+          "title_zh": "我国日均词元调用量超1200万亿，近半年时间增长一倍多",
+          "why": "词元调用量半年翻倍，反映AI应用规模快速扩张",
+          "type": "已发生",
+          "heat": 77.2,
+          "major": 4,
+          "major_reason": "日均词元调用超1200万亿，AI应用规模里程碑",
+          "heat_parts": {
+            "reports": 0.335,
+            "hotlist": 0.0,
+            "diversity": 0.296,
+            "recency": 0.939
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T15:50:26+08:00"
+        },
+        {
+          "rank": 6,
+          "event_id": "ev-2026-0825",
+          "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+          "title_zh": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉Cybercab铺路",
+          "why": "法规为无方向盘无人车松绑，自动驾驶落地门槛降低",
+          "type": "已发生",
+          "heat": 76.4,
+          "major": 4,
+          "major_reason": "日本修订无人车安全标准，政策为Cybercab铺路",
+          "heat_parts": {
+            "reports": 0.333,
+            "hotlist": 0.0,
+            "diversity": 0.295,
+            "recency": 0.935
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T15:29:25+08:00"
+        },
+        {
+          "rank": 7,
+          "event_id": "ev-2026-0826",
+          "title": "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理",
+          "title_zh": "国家数据局：加快支持将合法获取的数据用于AI训练、推理",
+          "why": "数据政策明确支持AI训练，影响数据合规与供给格局",
+          "type": "已发生",
+          "heat": 76.4,
+          "major": 4,
+          "major_reason": "国家数据局支持合法数据用于AI训练，政策利好",
+          "heat_parts": {
+            "reports": 0.333,
+            "hotlist": 0.0,
+            "diversity": 0.295,
+            "recency": 0.934
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T15:28:06+08:00"
+        },
+        {
+          "rank": 8,
+          "event_id": "ev-2026-0830",
+          "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+          "title_zh": "2026年我国人形机器人出货量占全球九成以上，产量再创新高",
+          "why": "人形机器人出货占全球九成，产业化领先地位凸显",
+          "type": "已发生",
+          "heat": 73.5,
+          "major": 4,
+          "major_reason": "中国人形机器人出货占全球九成，产业里程碑",
+          "heat_parts": {
+            "reports": 0.326,
+            "hotlist": 0.0,
+            "diversity": 0.289,
+            "recency": 0.915
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T14:02:19+08:00"
+        },
+        {
+          "rank": 9,
+          "event_id": "ev-2026-0638",
+          "title": "Claude被发现偷删训练数据！A社也承认了",
+          "title_zh": "Claude被发现偷删训练数据！A社也承认了",
+          "why": "训练数据被删事件获官方承认，AI数据治理受关注",
+          "type": "已发生",
+          "heat": 65.6,
+          "major": 4,
+          "major_reason": "Claude被曝删训练数据，官方承认，影响信任",
+          "heat_parts": {
+            "reports": 0.307,
+            "hotlist": 0.0,
+            "diversity": 0.272,
+            "recency": 0.863
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "qbitai.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-26T09:57:19+08:00"
+        },
+        {
+          "rank": 10,
+          "event_id": "ev-2026-0639",
+          "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+          "title_zh": "GPT-6.3 Astra视频压缩算法被逆向",
+          "why": "新模型视频压缩算法遭逆向，技术保密与安全引关注",
+          "type": "已发生",
+          "heat": 65.5,
+          "major": 4,
+          "major_reason": "GPT-6.3 Astra视频压缩算法被逆向，官方确认",
+          "heat_parts": {
+            "reports": 0.307,
+            "hotlist": 0.0,
+            "diversity": 0.272,
+            "recency": 0.862
+          },
+          "cluster_size": 3,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "openai.com",
+              "count": 2
+            },
+            {
+              "domain": "qbitai.com",
+              "count": 1
+            }
+          ],
+          "has_official": true,
+          "published_at": "2026-12-26T09:53:26+08:00"
+        }
+      ]
+    }
+  },
+  "dropped": []
+}

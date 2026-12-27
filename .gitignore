@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/
+
+# 内部文件（不进公开仓库）
+/STATE.md
+/TASK-*.md
+/DESIGN-STANCE.md
+/design/
+/site-shots/
+/archive/
+/PUBLIC_URL.txt
+/.notify-state
+/notify-readonly.sh
