@@ -1,11 +1,16 @@
 {
   "schema_version": 1,
-  "latest": "2026-W52",
+  "latest": "2026-W53",
   "snapshots": [
     {
       "week": "2026-W52",
       "file": "snapshot-2026-W52.json",
       "generated_at": "2026-12-26T20:13:35+08:00"
+    },
+    {
+      "week": "2026-W53",
+      "file": "snapshot-2026-W53.json",
+      "generated_at": "2027-01-01T20:02:42+08:00"
     }
   ]
 }

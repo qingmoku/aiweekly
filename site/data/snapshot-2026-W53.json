@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "week": "2026-W53",
+  "generated_at": "2027-01-01T20:02:42+08:00",
+  "window": {
+    "from": "2026-12-25",
+    "to": "2027-01-01"
+  },
+  "expires_at": "2027-01-15",
+  "sources": {
+    "total": 23,
+    "ok": 20,
+    "failed": [
+      {
+        "id": "36kr",
+        "reason": "RuntimeError: 返回内容非有效 Feed（可能被安全验证/风控拦截）"
+      },
+      {
+        "id": "hunyuan",
+        "reason": "RuntimeError: 页面为 JS 渲染/无可解析新闻链接"
+      },
+      {
+        "id": "kimi",
+        "reason": "RuntimeError: 页面为 JS 渲染/无可解析新闻链接"
+      }
+    ]
+  },
+  "has_previous": true,
+  "boards": {
+    "A": {
+      "name": "从业者圈",
+      "basis": "本榜热度 = HN / Product Hunt / 英文科技媒体讨论度加权（0–100）。排序＝二维前沿，非单纯热度排序。",
+      "items": [
+        {
+          "rank": 1,
+          "event_id": "ev-2027-0048",
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "title_zh": "Codex Desktop 在关闭分析功能的情况下仍将原始 Git diff 发送至分析服务",
+          "why": "隐私开关形同虚设，开发者代码可能被外传，值得警惕。",
+          "type": "已发生",
+          "heat": 100.0,
+          "major": 3,
+          "major_reason": "Codex 隐私泄露，开发者需关注",
+          "heat_parts": {
+            "hn": 0.935,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "github.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T15:21:10+08:00"
+        },
+        {
+          "rank": 2,
+          "event_id": "ev-2027-0054",
+          "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+          "title_zh": "Anthropic 称已将两年用户数据发送给外部公司",
+          "why": "AI 公司数据外流事件，涉及用户隐私与合规风险。",
+          "type": "已发生",
+          "heat": 41.7,
+          "major": 4,
+          "major_reason": "Anthropic外传两年用户数据，重大隐私事件",
+          "heat_parts": {
+            "hn": 0.424,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "businessinsider.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T14:52:09+08:00"
+        },
+        {
+          "rank": 3,
+          "event_id": "ev-2027-0079",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "title_zh": "FBI 正在调查谷歌 Gemini AI 代码泄露事件",
+          "why": "主流 AI 产品代码泄露并惊动执法机构，安全信号强烈。",
+          "type": "已发生",
+          "heat": 16.4,
+          "major": 4,
+          "major_reason": "Gemini代码泄露遭FBI调查，重大事件",
+          "heat_parts": {
+            "hn": 0.0,
+            "media": 0.259,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "theverge.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-30T22:28:47+08:00"
+        },
+        {
+          "rank": 4,
+          "event_id": "ev-2027-0085",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "title_zh": "Anthropic 移除 Claude 静默扫描用户设备的功能",
+          "why": "未经告知的设备扫描引发争议，AI 隐私边界再受审视。",
+          "type": "已发生",
+          "heat": 8.9,
+          "major": 4,
+          "major_reason": "Anthropic移除静默扫描设备功能，隐私政策调整",
+          "heat_parts": {
+            "hn": 0.0,
+            "media": 0.175,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "theverge.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-29T19:11:29+08:00"
+        },
+        {
+          "rank": 5,
+          "event_id": "ev-2027-0007",
+          "title": "The European Firms Dropping American AI Models over Access Fears",
+          "title_zh": "欧洲企业因访问权限担忧弃用美国 AI 模型",
+          "why": "数据主权与访问控制担忧正推动企业转向本土 AI 方案。",
+          "type": "已发生",
+          "heat": 0.6,
+          "major": 4,
+          "major_reason": "欧洲企业弃用美系模型，结构性变化",
+          "heat_parts": {
+            "hn": 0.063,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "businessinsider.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T19:20:02+08:00"
+        },
+        {
+          "rank": 6,
+          "event_id": "ev-2027-0070",
+          "title": "Xiaomi-Robotics-2",
+          "title_zh": "小米机器人 2 代",
+          "why": "小米机器人新品上榜，反映消费级机器人持续升温。",
+          "type": "已发生",
+          "heat": 19.0,
+          "major": 3,
+          "major_reason": "小米机器人新品发布，值得了解",
+          "heat_parts": {
+            "hn": 0.0,
+            "media": 0.0,
+            "ph": 0.505
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "producthunt.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T04:38:58+08:00"
+        },
+        {
+          "rank": 7,
+          "event_id": "ev-2027-0003",
+          "title": "OpenAI claims to have disproved weak and strong cosmic censorship",
+          "title_zh": "OpenAI 声称已证伪弱宇宙审查与强宇宙审查猜想",
+          "why": "AI 涉足基础物理证明，引发对 AI 科研能力的讨论。",
+          "type": "已发生",
+          "heat": 17.3,
+          "major": 3,
+          "major_reason": "OpenAI宣称物理突破，待验证",
+          "heat_parts": {
+            "hn": 0.21,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "github.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T19:35:50+08:00"
+        },
+        {
+          "rank": 8,
+          "event_id": "ev-2027-0084",
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "title_zh": "Claude 办公套件是迈向职场“垃圾化”的合理一步",
+          "why": "AI 办公套件扩张引发对工作质量与内容同质化的反思。",
+          "type": "已发生",
+          "heat": 16.9,
+          "major": 3,
+          "major_reason": "Claude办公套件评论，值得了解",
+          "heat_parts": {
+            "hn": 0.0,
+            "media": 0.265,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "theverge.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-31T00:07:27+08:00"
+        },
+        {
+          "rank": 9,
+          "event_id": "ev-2027-0082",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "title_zh": "Meta AI 负责人称人类“愚蠢”并预言人类不再工作的后 AI 社会",
+          "why": "头部 AI 高管言论引发对就业与人类价值的激烈争议。",
+          "type": "已发生",
+          "heat": 11.7,
+          "major": 3,
+          "major_reason": "Meta AI高管争议言论，值得关注",
+          "heat_parts": {
+            "hn": 0.0,
+            "media": 0.207,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "theverge.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-30T07:02:50+08:00"
+        },
+        {
+          "rank": 10,
+          "event_id": "ev-2027-0024",
+          "title": "Lex Fridman: Bruce Schneier: AI Breaking Cryptography, Security, Spying, Privacy [video]",
+          "title_zh": "Lex Fridman：Bruce Schneier 谈 AI 破解密码学、安全、监控与隐私",
+          "why": "安全权威谈 AI 对密码学与隐私的冲击，议题紧迫。",
+          "type": "已发生",
+          "heat": 11.5,
+          "major": 3,
+          "major_reason": "AI安全与密码学访谈，值得了解",
+          "heat_parts": {
+            "hn": 0.159,
+            "media": 0.0,
+            "ph": 0.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "youtube.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T17:32:12+08:00"
+        }
+      ]
+    },
+    "B": {
+      "name": "中文互联网",
+      "basis": "本榜热度 = 中文科技媒体报道家数（0–100 归一），不是阅读量。",
+      "items": [
+        {
+          "rank": 1,
+          "event_id": "ev-2027-0110",
+          "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+          "title_zh": "国内首个全AI跨年晚会：安徽卫视主持人、演员、观众均为AI，由爱奇艺打造",
+          "why": "全AI晚会首次落地卫视，AI内容生产进入大众娱乐场景",
+          "type": "已发生",
+          "heat": 100.0,
+          "major": 3,
+          "major_reason": "国内首个全AI晚会，AI内容生产里程碑",
+          "heat_parts": {
+            "reports": 0.356,
+            "hotlist": 1.0,
+            "diversity": 0.631,
+            "recency": 1.0
+          },
+          "cluster_size": 3,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            },
+            {
+              "domain": "m.baidu.com",
+              "count": 1
+            },
+            {
+              "domain": "toutiao.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T20:01:51+08:00"
+        },
+        {
+          "rank": 2,
+          "event_id": "ev-2027-0104",
+          "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+          "title_zh": "中国移动拟采购1.1万张阿里平头哥加速卡，自筹资金加码AI服务器",
+          "why": "运营商大单采购国产加速卡，国产算力供应链受关注",
+          "type": "已发生",
+          "heat": 42.0,
+          "major": 4,
+          "major_reason": "中国移动万卡采购，国产算力大单",
+          "heat_parts": {
+            "reports": 0.344,
+            "hotlist": 0.0,
+            "diversity": 0.305,
+            "recency": 0.966
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T17:36:56+08:00"
+        },
+        {
+          "rank": 3,
+          "event_id": "ev-2027-0105",
+          "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场",
+          "title_zh": "4人60天训出2.66T开源AI基座：River-1-Base登场",
+          "why": "小团队短周期训出超大基座，开源大模型门槛再降",
+          "type": "已发生",
+          "heat": 41.6,
+          "major": 4,
+          "major_reason": "4人60天训2.66T开源基座，效率突破",
+          "heat_parts": {
+            "reports": 0.342,
+            "hotlist": 0.0,
+            "diversity": 0.303,
+            "recency": 0.96
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T17:10:45+08:00"
+        },
+        {
+          "rank": 4,
+          "event_id": "ev-2027-0108",
+          "title": "美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构",
+          "title_zh": "美国白宫要打造“世界最安全SI模型”，OpenAI、Anthropic等头部科技公司已聘请独立监管机构",
+          "why": "白宫推动最安全模型，头部公司引入独立监管，AI安全治理升温",
+          "type": "已发生",
+          "heat": 40.7,
+          "major": 4,
+          "major_reason": "白宫推最安全SI模型，政策监管动向",
+          "heat_parts": {
+            "reports": 0.338,
+            "hotlist": 0.0,
+            "diversity": 0.299,
+            "recency": 0.948
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T16:18:33+08:00"
+        },
+        {
+          "rank": 5,
+          "event_id": "ev-2027-0114",
+          "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+          "title_zh": "两年半才发现：Anthropic承认长期错误向合作方共享聊天标题、位置等用户信息",
+          "why": "头部AI公司长期误共享用户信息，隐私合规风险凸显",
+          "type": "已发生",
+          "heat": 37.5,
+          "major": 4,
+          "major_reason": "Anthropic承认长期共享用户信息，重大隐私",
+          "heat_parts": {
+            "reports": 0.323,
+            "hotlist": 0.0,
+            "diversity": 0.286,
+            "recency": 0.907
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "ithome.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T13:17:07+08:00"
+        },
+        {
+          "rank": 6,
+          "event_id": "ev-2027-0092",
+          "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+          "title_zh": "Manifold AI流形空间获超3亿元A1轮融资，构建国产“具身Astra”",
+          "why": "具身智能公司获超3亿元融资，国产具身模型赛道升温",
+          "type": "已发生",
+          "heat": 17.2,
+          "major": 4,
+          "major_reason": "具身智能公司超3亿融资，结构性变化",
+          "heat_parts": {
+            "reports": 0.229,
+            "hotlist": 0.0,
+            "diversity": 0.203,
+            "recency": 0.643
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "qbitai.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2026-12-31T13:28:39+08:00"
+        },
+        {
+          "rank": 7,
+          "event_id": "ev-2027-0125",
+          "title": "Anthropic首席技术官致歉",
+          "title_zh": "Anthropic首席技术官致歉",
+          "why": "CTO公开致歉，与用户信息共享争议相关，引发关注",
+          "type": "已发生",
+          "heat": 45.6,
+          "major": 3,
+          "major_reason": "Anthropic CTO致歉，涉用户数据事件",
+          "heat_parts": {
+            "reports": 0.0,
+            "hotlist": 1.0,
+            "diversity": 0.315,
+            "recency": 1.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "m.baidu.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T20:01:51+08:00"
+        },
+        {
+          "rank": 8,
+          "event_id": "ev-2027-0098",
+          "title": "云与 AI 走到下一阶段，AWS CEO 如何解释「信任、成本与确定性」？",
+          "title_zh": "云与AI走到下一阶段，AWS CEO如何解释“信任、成本与确定性”？",
+          "why": "AWS CEO谈云与AI下一阶段，聚焦信任、成本与确定性",
+          "type": "已发生",
+          "heat": 44.6,
+          "major": 3,
+          "major_reason": "AWS CEO谈云与AI信任成本，行业观点",
+          "heat_parts": {
+            "reports": 0.356,
+            "hotlist": 0.0,
+            "diversity": 0.315,
+            "recency": 1.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "pro.jiqizhixin.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T20:01:51+08:00"
+        },
+        {
+          "rank": 9,
+          "event_id": "ev-2027-0099",
+          "title": "LLM 加持的形式化验证会是「代码泔水」的解药吗？",
+          "title_zh": "LLM加持的形式化验证会是“代码泔水”的解药吗？",
+          "why": "探讨LLM形式化验证能否治理低质代码，AI编程质量受关注",
+          "type": "已发生",
+          "heat": 44.6,
+          "major": 3,
+          "major_reason": "LLM形式化验证，技术方向值得关注",
+          "heat_parts": {
+            "reports": 0.356,
+            "hotlist": 0.0,
+            "diversity": 0.315,
+            "recency": 1.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "pro.jiqizhixin.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T20:01:51+08:00"
+        },
+        {
+          "rank": 10,
+          "event_id": "ev-2027-0100",
+          "title": "AI 降低软件开发成本后，为什么 Ruby on Rails 创始人想重新开发操作系统？",
+          "title_zh": "AI降低软件开发成本后，为什么Ruby on Rails创始人想重新开发操作系统？",
+          "why": "AI压低开发成本后，Rails创始人重提操作系统，引发思考",
+          "type": "已发生",
+          "heat": 44.6,
+          "major": 3,
+          "major_reason": "AI降本后OS重开发，行业思辨",
+          "heat_parts": {
+            "reports": 0.356,
+            "hotlist": 0.0,
+            "diversity": 0.315,
+            "recency": 1.0
+          },
+          "cluster_size": 1,
+          "other_board_rank": null,
+          "delta": {
+            "dir": "new",
+            "prev_rank": null
+          },
+          "sources": [
+            {
+              "domain": "pro.jiqizhixin.com",
+              "count": 1
+            }
+          ],
+          "has_official": false,
+          "published_at": "2027-01-01T20:01:51+08:00"
+        }
+      ]
+    }
+  },
+  "dropped": [
+    {
+      "event_id": "ev-2026-0582",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "board": "A",
+      "prev_rank": 1
+    },
+    {
+      "event_id": "ev-2026-0580",
+      "title": "South Korean Banks breached by 26 year old using Claude Code and Artex",
+      "board": "A",
+      "prev_rank": 2
+    },
+    {
+      "event_id": "ev-2026-0587",
+      "title": "Ling-3.3-Flash",
+      "board": "A",
+      "prev_rank": 3
+    },
+    {
+      "event_id": "ev-2026-0537",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "board": "A",
+      "prev_rank": 4
+    },
+    {
+      "event_id": "ev-2026-0552",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "board": "A",
+      "prev_rank": 5
+    },
+    {
+      "event_id": "ev-2026-0542",
+      "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
+      "board": "A",
+      "prev_rank": 6
+    },
+    {
+      "event_id": "ev-2026-0570",
+      "title": "Meta spends $100M+ a year licensing news content for AI, court filing says",
+      "board": "A",
+      "prev_rank": 7
+    },
+    {
+      "event_id": "ev-2026-0555",
+      "title": "Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs",
+      "board": "A",
+      "prev_rank": 8
+    },
+    {
+      "event_id": "ev-2026-0890",
+      "title": "2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts",
+      "board": "A",
+      "prev_rank": 9
+    },
+    {
+      "event_id": "ev-2026-0590",
+      "title": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+      "board": "A",
+      "prev_rank": 10
+    },
+    {
+      "event_id": "ev-2026-0839",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "board": "B",
+      "prev_rank": 1
+    },
+    {
+      "event_id": "ev-2026-0907",
+      "title": "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ",
+      "board": "B",
+      "prev_rank": 2
+    },
+    {
+      "event_id": "ev-2026-0646",
+      "title": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+      "board": "B",
+      "prev_rank": 3
+    },
+    {
+      "event_id": "ev-2026-0822",
+      "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+      "board": "B",
+      "prev_rank": 4
+    },
+    {
+      "event_id": "ev-2026-0823",
+      "title": "我国日均词元调用量超 1200 万亿，近半年时间增长一倍多",
+      "board": "B",
+      "prev_rank": 5
+    },
+    {
+      "event_id": "ev-2026-0825",
+      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+      "board": "B",
+      "prev_rank": 6
+    },
+    {
+      "event_id": "ev-2026-0826",
+      "title": "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理",
+      "board": "B",
+      "prev_rank": 7
+    },
+    {
+      "event_id": "ev-2026-0830",
+      "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+      "board": "B",
+      "prev_rank": 8
+    },
+    {
+      "event_id": "ev-2026-0638",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "board": "B",
+      "prev_rank": 9
+    },
+    {
+      "event_id": "ev-2026-0639",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "board": "B",
+      "prev_rank": 10
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 /* AI 圈每周十件大事 · Service Worker：shell 预缓存 + 数据 stale-while-revalidate */
-var VERSION = 'aiweekly-v2';
+var VERSION = 'aiweekly-2026-W53';
 var SHELL = [
   './',
   './index.html',
